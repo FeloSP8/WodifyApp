@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Wodify</string>
+    <string name="app_description">Obtén los wods de la semana</string>
+</resources>
